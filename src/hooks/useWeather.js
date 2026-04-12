@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { getWeatherIcon } from "../utils/weatherIcons";
 
-const apiKey = "15f83ba59c6792fb953b832593e7012f";
+const apiKey = import.meta.env.VITE_API_KEY;
 
 export const useWeather = () => {
   const [data, setData] = useState(null);
